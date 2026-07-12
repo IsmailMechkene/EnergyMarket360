@@ -4,7 +4,7 @@ import time
 import hashlib
 import requests
 
-PASSWORD = "admin1234"
+PASSWORD = "admin12345"
 API_KEY = "sk-test-123456789"
 
 users = []
